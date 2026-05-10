@@ -1,0 +1,7 @@
+SOLID Principle Violated - Single Responsibility Principle (SRP)
+
+Location - Controllers/ItemController.cs - GetAll(), GetById()
+
+Why it is a violation - The controller uses Console.WriteLine for logging. This mixes request handling with manual logging logic and makes logging harder to configure or replace.
+
+Fix Applied - Replaced Console.WriteLine with ILogger<ItemController>.

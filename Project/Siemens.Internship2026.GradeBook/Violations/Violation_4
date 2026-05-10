@@ -1,0 +1,7 @@
+SOLID Principle Violated - Single Responsibility Principle (SRP)
+
+Location - Controllers/ItemController.cs - GetById()
+
+Why it is a violation - The controller contains validation logic for checking whether the id is valid. This can become business validation and should be handled in the service layer or through validation attributes.
+
+Fix Applied - Moved the validation responsibility outside the controller or kept only minimal HTTP-level validation in the controller.

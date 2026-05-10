@@ -1,0 +1,7 @@
+SOLID Principle Violated - Dependency Inversion Principle (DIP)
+
+Location - Controllers/ItemController.cs - constructor and field _reader
+
+Why it is a violation - The controller depends directly on IItemReader, which represents the data access layer. According to the required layered architecture, the controller should depend on a service abstraction, not directly on the repository/reader.
+
+Fix Applied - Introduced IItemService and ItemService. The controller now depends on IItemService, while ItemService depends on IItemReader.

@@ -1,0 +1,7 @@
+ SOLID Principle Violated - Single Responsibility Principle (SRP)
+
+ Location - Controllers/ItemController.cs - GetAll()
+
+ Why it is a violation - The controller contains business logic by calculating the total number of items and the average value. The controller should only handle HTTP requests and responses, while business logic should be placed in the service layer.
+
+ Fix Applied - Moved the statistics calculation logic into a dedicated service class, ItemService.
